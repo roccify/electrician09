@@ -1,0 +1,23 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import ServiceDetail from '../components/ServiceDetail.astro';
+import CTA from '../components/CTA.astro';
+import content from '../data/content.json';
+const seo = content.seo.services;
+const hero = content.heroes.services;
+---
+<Layout title={seo.title} description={seo.description} ogImage={seo.ogImage} page="services">
+  <Hero headline={hero.headline} subheadline={hero.subheadline} image={hero.image} />
+  <section class="py-14 md:py-16 bg-white">
+    <div class="max-w-3xl mx-auto px-6 sm:px-8 text-center">
+      <p class="text-lg md:text-xl text-gray-500 leading-relaxed font-light">
+        We offer a full range of licensed electrical services for residential and commercial properties in Spokane Valley and the surrounding area. Click any service below to learn more.
+      </p>
+    </div>
+  </section>
+  {content.services.map((service, index) => (
+    <ServiceDetail service={service} index={index} />
+  ))}
+  <CTA />
+</Layout>

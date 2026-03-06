@@ -1,0 +1,19 @@
+---
+import content from '../data/content.json';
+const facts = content.about.quickFacts;
+---
+<section class="py-16 md:py-20 bg-white border-t border-gray-100">
+  <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+    <div class="section-label text-gray-400 mb-10">By the Numbers</div>
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-px bg-gray-200">
+      {facts.map((fact) => (
+        <div class="bg-white p-8 lg:p-10 text-center group hover:bg-amber-50 transition-colors">
+          <div class="font-display count-up mb-2 leading-none" style="font-size: clamp(3rem, 5vw, 4.5rem); color: var(--amber); letter-spacing: 0.02em;">
+            {fact.number}
+          </div>
+          <div class="text-gray-500 text-sm font-medium uppercase tracking-wide">{fact.label}</div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

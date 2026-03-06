@@ -1,0 +1,436 @@
+{
+  "_INSTRUCTIONS": "REPLACE ALL DEMO DATA BELOW WITH CLIENT INFO. Business name, phone, email, address, hours, services, testimonials, FAQ, images -- everything must be customized. Delete this field when done.",
+  "businessName": "Pinnacle Power Systems",
+  "shortName": "Pinnacle",
+  "tagline": "Spokane Valley's Trusted Electricians Since 2013",
+  "accentColor": "amber",
+  "foundedYear": 2013,
+  "contact": {
+    "phoneDisplay": "(509) 321-7841",
+    "phoneClick": "tel:+15093217841",
+    "email": "info@pinnaclepowersystems.com",
+    "address": "8919 E Euclid Ave, Spokane Valley, WA 99212",
+    "mapCaption": "Proudly serving Spokane Valley and surrounding areas",
+    "serviceArea": "Spokane Valley, WA and nearby towns including Liberty Lake, Spokane, Millwood, and Veradale",
+    "googleMapsEmbed": "https://maps.google.com/maps?q=8919+E+Euclid+Ave,+Spokane+Valley,+WA+99212&t=&z=15&ie=UTF8&iwloc=&output=embed"
+  },
+  "hours": {
+    "weekdays": "Mon-Fri: 7:00 AM - 6:00 PM",
+    "saturday": "Sat: 8:00 AM - 2:00 PM",
+    "sunday": "Sun: Emergency Only"
+  },
+  "social": {
+    "facebook": "https://facebook.com",
+    "instagram": "https://instagram.com",
+    "google": "https://google.com",
+    "yelp": "https://yelp.com"
+  },
+  "nav": [
+    { "label": "Home", "href": "/" },
+    { "label": "Services", "href": "/services", "dropdown": true },
+    { "label": "About", "href": "/about" },
+    { "label": "Contact", "href": "/contact" }
+  ],
+  "heroes": {
+    "home": {
+      "headline": "Licensed Electricians in Spokane Valley, WA",
+      "subheadline": "Fully licensed and insured since 2013. Panel upgrades, EV chargers, code corrections, and emergency repairs -- completed on time with transparent pricing.",
+      "ctaPrimary": { "label": "Request Service", "href": "/contact" },
+      "ctaSecondary": { "label": "Call (509) 321-7841", "href": "tel:+15093217841" },
+      "image": {
+        "url": "/images/hero-home.jpg",
+        "alt": "Licensed electrician working on a residential electrical panel in Spokane Valley",
+        "fallback": "linear-gradient(135deg, #1c1917 0%, #292524 100%)"
+      }
+    },
+    "services": {
+      "headline": "Our Electrical Services",
+      "subheadline": "Code-compliant electrical solutions for homes and businesses across Spokane Valley.",
+      "image": {
+        "url": "/images/hero-services.jpg",
+        "alt": "Electrician installing commercial wiring on a job site",
+        "fallback": "linear-gradient(135deg, #1c1917 0%, #292524 100%)"
+      }
+    },
+    "about": {
+      "headline": "About Pinnacle Power Systems",
+      "subheadline": "Locally owned. Fully licensed. Built on transparency and technical integrity.",
+      "image": {
+        "url": "/images/hero-about.jpg",
+        "alt": "Pinnacle Power Systems electricians on a commercial job site",
+        "fallback": "linear-gradient(135deg, #1c1917 0%, #292524 100%)"
+      }
+    },
+    "contact": {
+      "headline": "Get in Touch With Us",
+      "subheadline": "Ready to schedule service or get a quote? Reach out -- we respond within one business day.",
+      "image": {
+        "url": "/images/hero-contact.jpg",
+        "alt": "Electrician reviewing plans on a residential project",
+        "fallback": "linear-gradient(135deg, #1c1917 0%, #292524 100%)"
+      }
+    }
+  },
+  "socialProof": [
+    { "text": "Serving Spokane Valley Since 2013", "icon": "star" },
+    { "text": "WA Licensed & Insured", "icon": "shield" },
+    { "text": "600+ Projects Completed", "icon": "trophy" },
+    { "text": "Free Estimates", "icon": "dollar" }
+  ],
+  "intro": {
+    "text": "Pinnacle Power Systems provides licensed electrical services for homes and businesses throughout Spokane Valley and the greater Spokane area. From panel upgrades and EV charger installations to code corrections and emergency repairs, we handle every job with technical precision and clear communication."
+  },
+  "homepageServiceIds": [
+    "panel-upgrades",
+    "emergency-repairs",
+    "lighting-installation",
+    "code-compliance",
+    "ev-charger-installation",
+    "commercial-tenant-improvements"
+  ],
+  "howItWorks": {
+    "headline": "How It Works",
+    "subheadline": "Getting electrical work done does not have to be complicated. Here is what to expect.",
+    "steps": [
+      {
+        "number": "1",
+        "title": "Request a Quote",
+        "description": "Call us or fill out the contact form. Tell us about your property and what electrical work you need."
+      },
+      {
+        "number": "2",
+        "title": "On-Site Assessment",
+        "description": "We will visit your property, assess the scope, and provide a clear written estimate with no hidden fees."
+      },
+      {
+        "number": "3",
+        "title": "Licensed Work, Done Right",
+        "description": "Our licensed electricians complete the job to code, pull permits where required, and clean up when finished."
+      }
+    ]
+  },
+  "services": [
+    {
+      "id": "panel-upgrades",
+      "name": "Electrical Panel Upgrades",
+      "shortDescription": "Safe, code-compliant panel replacements and capacity upgrades for homes and businesses.",
+      "icon": "grid",
+      "image": {
+        "url": "/images/svc-panel.jpg",
+        "alt": "Licensed electrician upgrading a residential electrical panel",
+        "fallback": "linear-gradient(135deg, #292524 0%, #FFBF00 100%)"
+      },
+      "problem": [
+        "An outdated or undersized electrical panel is one of the most common -- and most overlooked -- hazards in older homes. Breakers that trip repeatedly, flickering lights, or a panel with fuses instead of breakers are signs the system cannot keep up with modern electrical loads.",
+        "Adding new appliances, HVAC equipment, or EV chargers to an overloaded panel creates real fire and safety risks. Many insurance providers will flag or refuse coverage for homes with Federal Pacific or Zinsco panels -- both known to fail.",
+        "Delaying a panel upgrade does not save money. It increases the odds of a costly failure, potential fire damage, or a failed home inspection when you try to sell."
+      ],
+      "solution": [
+        "We assess your current panel capacity, load requirements, and code compliance before recommending a replacement size. Most residential upgrades move from a 100A to 200A service, but we size each job to your actual needs.",
+        "Our electricians pull all required permits, coordinate with your utility provider, and install the new panel to current NEC and Washington state code. We handle the inspection process from start to finish.",
+        "You get a properly documented, inspected upgrade -- with a system that can handle today's loads and accommodate future additions without issue."
+      ],
+      "benefits": [
+        "Sized to Current and Future Load Needs",
+        "Permit-Pulled and Inspected to Code",
+        "Utility Coordination Handled for You",
+        "Documentation Provided for Insurance"
+      ],
+      "keywords": ["electrical panel upgrade spokane valley", "breaker box replacement WA"]
+    },
+    {
+      "id": "emergency-repairs",
+      "name": "Emergency Electrical Repairs",
+      "shortDescription": "24/7 response for power outages, sparking outlets, tripped breakers, and urgent electrical failures.",
+      "icon": "clock",
+      "image": {
+        "url": "/images/svc-emergency.jpg",
+        "alt": "Electrician responding to an emergency electrical repair at a home",
+        "fallback": "linear-gradient(135deg, #292524 0%, #FFBF00 100%)"
+      },
+      "problem": [
+        "Electrical emergencies do not wait for business hours. A sparking outlet, burning smell, partial power loss, or complete outage can happen at any time -- and waiting until Monday morning is not always safe or practical.",
+        "The frustrating reality is that most electricians do not offer true 24/7 response. You end up leaving a voicemail or dealing with an answering service that cannot commit to a time.",
+        "Ignoring warning signs like flickering lights, warm outlets, or breakers that will not reset puts your home, family, and property at risk. These are indicators of active problems, not minor inconveniences."
+      ],
+      "solution": [
+        "We provide genuine 24/7 emergency response for Spokane Valley and surrounding areas. When you call, you reach a live technician -- not a recording.",
+        "Our trucks are stocked for the most common emergency scenarios: failed panels, burnt wiring, GFCI failures, meter socket damage, and total outages. Most emergency calls are resolved in a single visit.",
+        "After the immediate fix, we document what we found and provide a written summary of any additional issues discovered -- so you have full visibility into your electrical system's condition."
+      ],
+      "benefits": [
+        "24/7 Live Technician Response",
+        "Same-Day Service in Most Cases",
+        "Stocked Trucks for Fast Resolution",
+        "Written Summary After Every Visit"
+      ],
+      "keywords": ["emergency electrician spokane valley", "24/7 electrical repair WA"]
+    },
+    {
+      "id": "lighting-installation",
+      "name": "Lighting Installation & Retrofit",
+      "shortDescription": "Recessed, pendant, outdoor, and LED retrofit lighting installed cleanly and correctly.",
+      "icon": "sun",
+      "image": {
+        "url": "/images/svc-lighting.jpg",
+        "alt": "Electrician installing recessed LED lighting in a residential kitchen",
+        "fallback": "linear-gradient(135deg, #292524 0%, #FFBF00 100%)"
+      },
+      "problem": [
+        "Outdated lighting makes spaces feel dim, dated, and inefficient. Older fluorescent fixtures, incandescent recessed cans, and surface mount fixtures consume significantly more energy than modern LED alternatives.",
+        "DIY lighting projects that are not done to code can create real problems: undersized wiring, improper junction boxes, missing grounding, and fixtures installed without the correct load ratings.",
+        "For businesses, poor lighting affects customer perception and employee productivity. For homeowners, it lowers the comfort and value of the space."
+      ],
+      "solution": [
+        "We install recessed can lighting, pendant fixtures, under-cabinet LED strips, outdoor security lighting, and commercial-grade fluorescent-to-LED retrofits.",
+        "Every installation is done to code with proper boxes, correct wire gauges, and appropriate dimmer compatibility where needed. We advise on color temperature and lumen output for the intended use.",
+        "LED retrofits typically cut lighting energy costs by 40 to 60 percent and come with significantly longer bulb lifespans -- reducing both energy bills and maintenance overhead."
+      ],
+      "benefits": [
+        "LED Retrofit Cuts Energy Use 40-60%",
+        "Code-Compliant Wiring and Boxes",
+        "Indoor, Outdoor, and Commercial Options",
+        "Dimmer Compatibility Guidance Included"
+      ],
+      "keywords": ["lighting installation spokane valley", "LED retrofit electrician WA"]
+    },
+    {
+      "id": "code-compliance",
+      "name": "Code Compliance Corrections",
+      "shortDescription": "Identify and fix electrical code violations before they delay a sale or fail an inspection.",
+      "icon": "clipboard",
+      "image": {
+        "url": "/images/svc-compliance.jpg",
+        "alt": "Electrician inspecting wiring for code compliance in a residential panel room",
+        "fallback": "linear-gradient(135deg, #292524 0%, #FFBF00 100%)"
+      },
+      "problem": [
+        "Electrical code violations discovered during a home inspection can stall or kill a sale. Buyers lenders often require all electrical issues to be resolved before closing -- and the timeline is usually tight.",
+        "Common violations include missing GFCI protection in kitchens and bathrooms, ungrounded outlets, double-tapped breakers, exposed wiring in attics or crawl spaces, and improperly installed panels.",
+        "For rental properties, code violations create ongoing liability. A tenant injury related to a known electrical deficiency puts property owners at serious legal and financial risk."
+      ],
+      "solution": [
+        "We perform detailed walk-throughs to identify current code deficiencies, working from the inspector's report or conducting our own assessment. We provide a written scope before starting any work.",
+        "Our corrections are documented and permit-pulled where required. We coordinate directly with inspectors when re-inspection is needed and turn around most compliance jobs within a few days.",
+        "Whether you are preparing for a sale, updating a rental, or responding to an insurance requirement, we give you a clean written record of all corrections made."
+      ],
+      "benefits": [
+        "Pre-Sale Inspection Corrections Available",
+        "GFCI, Grounding, and Panel Corrections",
+        "Written Documentation for Every Fix",
+        "Fast Turnaround for Closing Deadlines"
+      ],
+      "keywords": ["electrical code compliance spokane valley", "code violation corrections WA"]
+    },
+    {
+      "id": "ev-charger-installation",
+      "name": "EV Charger Installation",
+      "shortDescription": "Level 2 home and commercial EV charger installation -- permitted, safe, and optimized for daily charging.",
+      "icon": "arrow",
+      "image": {
+        "url": "/images/svc-ev.jpg",
+        "alt": "Level 2 EV charger installed in a residential garage in Spokane Valley",
+        "fallback": "linear-gradient(135deg, #292524 0%, #FFBF00 100%)"
+      },
+      "problem": [
+        "Charging an electric vehicle on a standard 120V outlet can take 12 to 24 hours for a full charge -- far too slow for most owners. A Level 2 charger on a dedicated 240V circuit cuts that to 4 to 8 hours.",
+        "Many homeowners try to install chargers themselves or hire general handymen. Without a licensed electrician, you risk under-sized wiring, improper breaker sizing, failed permit inspections, and voided charger warranties.",
+        "As EV adoption increases, homes without a proper charging setup are becoming less competitive on the resale market. Installing now adds value while eliminating the daily friction of slow overnight charging."
+      ],
+      "solution": [
+        "We assess your panel available capacity and the most efficient routing for the new 240V circuit. If your panel needs additional capacity, we advise you upfront before any work begins.",
+        "We install the dedicated circuit and mount the Level 2 EVSE unit to your specifications -- garage wall, exterior mount, or pedestal. We pull permits and coordinate inspection where required by your municipality.",
+        "Most residential EV charger installations are completed in 2 to 4 hours. We test the full circuit and charger function before leaving and provide documentation for your charger rebate or warranty registration."
+      ],
+      "benefits": [
+        "Full Charge in 4 to 8 Hours",
+        "Permit-Pulled and Inspected",
+        "Panel Capacity Assessment Included",
+        "Rebate Documentation Provided"
+      ],
+      "keywords": ["EV charger installation spokane valley", "Level 2 charger electrician WA"]
+    },
+    {
+      "id": "commercial-tenant-improvements",
+      "name": "Commercial Tenant Improvements",
+      "shortDescription": "Electrical buildouts for commercial tenants -- from lighting and data circuits to panel and service upgrades.",
+      "icon": "building",
+      "image": {
+        "url": "/images/svc-commercial.jpg",
+        "alt": "Electricians completing a commercial tenant improvement electrical buildout",
+        "fallback": "linear-gradient(135deg, #292524 0%, #FFBF00 100%)"
+      },
+      "problem": [
+        "Commercial tenants moving into a new space often find the existing electrical infrastructure is not built for their specific use. Retail buildouts, restaurant conversions, and office remodels all require custom electrical work that existing panels and circuits were not designed to handle.",
+        "Working with electricians who are not experienced in commercial work creates delays. Missed permit requirements, wrong wire gauges for commercial loads, and poor coordination with other trades are common and expensive problems.",
+        "Electrical delays on a tenant improvement project push back opening dates, creating lost revenue for the tenant and friction with the property owner."
+      ],
+      "solution": [
+        "We work directly with general contractors, property managers, and tenants on commercial buildouts. We review the plans, pull permits, and schedule our work around the other trades to keep the project on track.",
+        "Our commercial work includes panel sub-feeds, dedicated circuits for kitchen equipment or heavy machinery, lighting layout and installation, data and low-voltage rough-in, and exterior signage circuits.",
+        "We provide documentation for the certificate of occupancy process and coordinate with the AHJ on inspections -- so you do not have to manage that process yourself."
+      ],
+      "benefits": [
+        "Commercial Permit and Inspection Handled",
+        "Coordination with General Contractors",
+        "Kitchen, Office, and Retail Buildouts",
+        "COO Documentation Provided"
+      ],
+      "keywords": ["commercial electrician spokane valley", "tenant improvement electrical WA"]
+    }
+  ],
+  "whyChooseUs": [
+    { "icon": "shield", "text": "WA Licensed & Fully Insured" },
+    { "icon": "clock", "text": "24/7 Emergency Response" },
+    { "icon": "document", "text": "Transparent Written Estimates" },
+    { "icon": "check", "text": "OSHA 30 Certified Team" }
+  ],
+  "testimonials": [
+    {
+      "text": "They upgraded our 100A panel to 200A and installed an EV charger in the same visit. Everything was permitted and inspected. Fast, clean, and no surprises on the invoice.",
+      "name": "Mark T.",
+      "location": "Spokane Valley, WA",
+      "rating": 5
+    },
+    {
+      "text": "Had a partial outage late on a Friday. Called Pinnacle and a technician was at my house within 90 minutes. Found a failed breaker, replaced it on the spot. Genuinely impressed.",
+      "name": "Susan K.",
+      "location": "Liberty Lake, WA",
+      "rating": 5
+    },
+    {
+      "text": "They handled all the electrical for our restaurant buildout. On time, coordinated well with our GC, and passed every inspection on the first try. Highly recommend for commercial work.",
+      "name": "David R.",
+      "location": "Spokane, WA",
+      "rating": 5
+    }
+  ],
+  "ctaBanner": {
+    "headline": "Need an Electrician in Spokane Valley?",
+    "subheadline": "Licensed, insured, and experienced across residential and commercial electrical. Get a written estimate with no obligation.",
+    "ctaPrimary": { "label": "Request Service", "href": "/contact" },
+    "ctaSecondary": { "label": "Call (509) 321-7841", "href": "tel:+15093217841" },
+    "image": {
+      "url": "/images/cta-banner.jpg",
+      "alt": "Electrician completing a service upgrade on a commercial property at dusk",
+      "fallback": "linear-gradient(135deg, #1c1917 0%, #292524 100%)"
+    }
+  },
+  "about": {
+    "originStory": [
+      "Pinnacle Power Systems started in 2013 with a straightforward approach: do licensed electrical work correctly, communicate clearly, and charge a fair price. No upsells. No unnecessary work. Just honest electrical service done to code.",
+      "What began as residential service calls in Spokane Valley grew into a full-service operation handling everything from panel upgrades and EV charger installations to large commercial tenant improvements. That growth came from referrals -- homeowners and contractors who saw the work and passed the name along.",
+      "Today, Pinnacle is a team of licensed electricians serving Spokane Valley, Liberty Lake, Spokane, Millwood, and Veradale. We are locally owned, carry full Washington state licensing and insurance, and plan to keep doing this work the right way."
+    ],
+    "storyImage": {
+      "url": "/images/about-story.jpg",
+      "alt": "Pinnacle Power Systems founder reviewing electrical plans on a job site",
+      "fallback": "linear-gradient(135deg, #292524 0%, #FFBF00 100%)"
+    },
+    "team": {
+      "description": "Our electricians bring over 40 combined years of experience across residential and commercial work. Every technician holds a valid Washington state electrical license, carries OSHA 30 certification, and is trained on current NEC standards. We are the kind of crew that cleans up the job site, pulls permits without being asked, and follows up after the inspection.",
+      "image": {
+        "url": "/images/about-team.jpg",
+        "alt": "Pinnacle Power Systems licensed electricians working on a commercial project",
+        "fallback": "linear-gradient(135deg, #292524 0%, #FFBF00 100%)"
+      }
+    },
+    "credentials": [
+      { "icon": "award", "text": "WA Electrical Contractor License #PINNAPS853PK" },
+      { "icon": "shield", "text": "General Liability Insurance" },
+      { "icon": "clipboard", "text": "OSHA 30 Certified" },
+      { "icon": "document", "text": "NEC Current Code Trained" },
+      { "icon": "check", "text": "Permit-Pulling on Every Required Job" },
+      { "icon": "pin", "text": "Locally Owned Since 2013" }
+    ],
+    "quickFacts": [
+      { "number": "12+", "label": "Years in Business" },
+      { "number": "600+", "label": "Projects Completed" },
+      { "number": "5", "label": "Communities Served" },
+      { "number": "40+", "label": "Years Combined Experience" }
+    ]
+  },
+  "contactForm": {
+    "contactEmail": "info@pinnaclepowersystems.com",
+    "heading": "Send Us a Message",
+    "subheading": "Tell us about your electrical project and we will get back to you within one business day.",
+    "fields": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "message": "Describe your electrical issue or project"
+    },
+    "submitLabel": "Send Message"
+  },
+  "seo": {
+    "home": {
+      "title": "Pinnacle Power Systems | Licensed Electricians in Spokane Valley, WA",
+      "description": "Licensed and insured electrical services in Spokane Valley, WA. Panel upgrades, EV chargers, emergency repairs, lighting installation, and code compliance for homes and businesses.",
+      "ogImage": "/images/hero-home.jpg"
+    },
+    "services": {
+      "title": "Electrical Services | Pinnacle Power Systems - Spokane Valley, WA",
+      "description": "Full-service electrical in Spokane Valley, WA: panel upgrades, emergency repairs, EV charger installation, lighting, code corrections, and commercial tenant improvements.",
+      "ogImage": "/images/hero-services.jpg"
+    },
+    "about": {
+      "title": "About Us | Pinnacle Power Systems - Spokane Valley, WA",
+      "description": "Locally owned since 2013. Learn about Pinnacle Power Systems, our licensed team, and why Spokane Valley homeowners and businesses trust us with their electrical work.",
+      "ogImage": "/images/hero-about.jpg"
+    },
+    "contact": {
+      "title": "Contact Us | Pinnacle Power Systems - Spokane Valley, WA",
+      "description": "Request electrical service from Pinnacle Power Systems in Spokane Valley, WA. Call (509) 321-7841 or fill out our contact form for a free estimate.",
+      "ogImage": "/images/hero-contact.jpg"
+    }
+  },
+  "footer": {
+    "copyright": "Pinnacle Power Systems. All rights reserved."
+  },
+  "gallery": [
+    { "url": "/images/work-1.jpg", "alt": "Completed 200A panel upgrade in a Spokane Valley home" },
+    { "url": "/images/work-2.jpg", "alt": "Level 2 EV charger installation in a residential garage" },
+    { "url": "/images/work-3.jpg", "alt": "LED recessed lighting retrofit in a commercial office space" },
+    { "url": "/images/work-4.jpg", "alt": "Commercial tenant improvement electrical buildout for a restaurant" },
+    { "url": "/images/work-5.jpg", "alt": "Code compliance corrections including GFCI outlet upgrades" },
+    { "url": "/images/work-6.jpg", "alt": "Outdoor security lighting installation on a residential property" }
+  ],
+  "faq": [
+    {
+      "question": "How much does an electrical panel upgrade cost?",
+      "answer": "Panel upgrades vary based on your current service size, the new capacity needed, and whether any associated wiring or metering work is required. We provide free on-site estimates with written pricing before any work begins -- no hidden fees."
+    },
+    {
+      "question": "Do you pull permits for your work?",
+      "answer": "Yes. Any work that requires a permit under Washington state electrical code -- panel upgrades, new circuits, EV chargers, and many other installations -- is permitted and inspected. We manage the permit process from application to final inspection."
+    },
+    {
+      "question": "How quickly can you respond to an emergency?",
+      "answer": "We offer 24/7 emergency response. For active electrical hazards -- sparking outlets, burning smells, partial outages -- we aim to have a technician on-site within 90 minutes in our service area."
+    },
+    {
+      "question": "Are you licensed and insured in Washington state?",
+      "answer": "Yes. We hold WA Electrical Contractor License #PINNAPS853PK and carry general liability insurance. We are happy to provide documentation upon request, including for lender or insurance requirements."
+    },
+    {
+      "question": "What areas do you serve?",
+      "answer": "We serve Spokane Valley and surrounding communities including Liberty Lake, Spokane, Millwood, and Veradale. If you are nearby and not sure if we cover your area, give us a call."
+    }
+  ],
+  "serviceArea": {
+    "headline": "Serving the Spokane Valley Area",
+    "subheadline": "Licensed electrical services for homes and businesses across eastern Washington.",
+    "cities": [
+      "Spokane Valley",
+      "Liberty Lake",
+      "Spokane",
+      "Millwood",
+      "Veradale",
+      "Otis Orchards",
+      "Greenacres",
+      "Opportunity",
+      "Trentwood",
+      "Dishman"
+    ]
+  }
+}

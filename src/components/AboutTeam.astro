@@ -1,0 +1,22 @@
+---
+import content from '../data/content.json';
+const team = content.about.team;
+---
+<section class="py-16 md:py-24 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+    <div class="flex flex-col lg:flex-row-reverse gap-14 lg:gap-20 items-center">
+      <div class="lg:w-5/12">
+        <div class="overflow-hidden aspect-[4/3]" style={`background: ${team.image.fallback};`}>
+          <img src={team.image.url} alt={team.image.alt} class="w-full h-full object-cover" loading="lazy" onerror="this.style.display='none'" />
+        </div>
+      </div>
+      <div class="lg:w-7/12">
+        <div class="section-label text-gray-400 mb-6">Our Team</div>
+        <h2 class="font-display leading-none mb-6" style="font-size: clamp(2.5rem, 4vw, 4rem); letter-spacing: 0.02em; text-transform: uppercase;">
+          Electricians You Can Trust
+        </h2>
+        <p class="text-gray-600 leading-relaxed text-lg">{team.description}</p>
+      </div>
+    </div>
+  </div>
+</section>

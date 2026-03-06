@@ -1,0 +1,28 @@
+---
+import content from '../data/content.json';
+import Icon from './Icon.astro';
+const items = content.whyChooseUs;
+---
+
+<!-- No top padding — directly follows HowItWorks white section -->
+<section class="relative overflow-hidden" style="background: #0a0a0a; padding: 3rem 0 3.5rem;">
+  <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+
+    <div class="section-label text-gray-500 mb-4">Why Pinnacle</div>
+    <h2 class="font-display text-white leading-none mb-8" style="font-size: clamp(2.2rem, 4vw, 3.5rem); letter-spacing: 0.02em; text-transform: uppercase;">
+      Why Customers Choose Us
+    </h2>
+
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-px bg-white/5">
+      {items.map((item) => (
+        <div class="bg-black/20 p-6 flex flex-col gap-4 hover:bg-white/5 transition-colors">
+          <div class="w-11 h-11 flex items-center justify-center flex-shrink-0" style="background:var(--amber);">
+            <Icon name={item.icon} class="w-5 h-5 text-black" />
+          </div>
+          <p class="text-white font-semibold leading-snug text-base">{item.text}</p>
+        </div>
+      ))}
+    </div>
+
+  </div>
+</section>
