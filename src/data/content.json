@@ -26,17 +26,36 @@
     "yelp": "https://yelp.com"
   },
   "nav": [
-    { "label": "Home", "href": "/" },
-    { "label": "Services", "href": "/services", "dropdown": true },
-    { "label": "About", "href": "/about" },
-    { "label": "Contact", "href": "/contact" }
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Services",
+      "href": "/services",
+      "dropdown": true
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
   ],
   "heroes": {
     "home": {
       "headline": "Licensed Electricians in Spokane Valley, WA",
       "subheadline": "Fully licensed and insured since 2013. Panel upgrades, EV chargers, code corrections, and emergency repairs -- completed on time with transparent pricing.",
-      "ctaPrimary": { "label": "Request Service", "href": "/contact" },
-      "ctaSecondary": { "label": "Call (509) 321-7841", "href": "tel:+15093217841" },
+      "ctaPrimary": {
+        "label": "Request Service",
+        "href": "/contact"
+      },
+      "ctaSecondary": {
+        "label": "Call (509) 321-7841",
+        "href": "tel:+15093217841"
+      },
       "image": {
         "url": "/images/hero-home.jpg",
         "alt": "Licensed electrician working on a residential electrical panel in Spokane Valley",
@@ -72,10 +91,22 @@
     }
   },
   "socialProof": [
-    { "text": "Serving Spokane Valley Since 2013", "icon": "star" },
-    { "text": "WA Licensed & Insured", "icon": "shield" },
-    { "text": "600+ Projects Completed", "icon": "trophy" },
-    { "text": "Free Estimates", "icon": "dollar" }
+    {
+      "text": "Serving Spokane Valley Since 2013",
+      "icon": "star"
+    },
+    {
+      "text": "WA Licensed & Insured",
+      "icon": "shield"
+    },
+    {
+      "text": "600+ Projects Completed",
+      "icon": "trophy"
+    },
+    {
+      "text": "Free Estimates",
+      "icon": "dollar"
+    }
   ],
   "intro": {
     "text": "Pinnacle Power Systems provides licensed electrical services for homes and businesses throughout Spokane Valley and the greater Spokane area. From panel upgrades and EV charger installations to code corrections and emergency repairs, we handle every job with technical precision and clear communication."
@@ -136,7 +167,10 @@
         "Utility Coordination Handled for You",
         "Documentation Provided for Insurance"
       ],
-      "keywords": ["electrical panel upgrade spokane valley", "breaker box replacement WA"]
+      "keywords": [
+        "electrical panel upgrade spokane valley",
+        "breaker box replacement WA"
+      ]
     },
     {
       "id": "emergency-repairs",
@@ -164,7 +198,10 @@
         "Stocked Trucks for Fast Resolution",
         "Written Summary After Every Visit"
       ],
-      "keywords": ["emergency electrician spokane valley", "24/7 electrical repair WA"]
+      "keywords": [
+        "emergency electrician spokane valley",
+        "24/7 electrical repair WA"
+      ]
     },
     {
       "id": "lighting-installation",
@@ -192,7 +229,10 @@
         "Indoor, Outdoor, and Commercial Options",
         "Dimmer Compatibility Guidance Included"
       ],
-      "keywords": ["lighting installation spokane valley", "LED retrofit electrician WA"]
+      "keywords": [
+        "lighting installation spokane valley",
+        "LED retrofit electrician WA"
+      ]
     },
     {
       "id": "code-compliance",
@@ -200,7 +240,7 @@
       "shortDescription": "Identify and fix electrical code violations before they delay a sale or fail an inspection.",
       "icon": "clipboard",
       "image": {
-        "url": "/images/service-02.jpg",
+        "url": "/images/service-04.jpg",
         "alt": "Electrician inspecting wiring for code compliance in a residential panel room",
         "fallback": "linear-gradient(135deg, #292524 0%, #FFBF00 100%)"
       },
@@ -220,7 +260,10 @@
         "Written Documentation for Every Fix",
         "Fast Turnaround for Closing Deadlines"
       ],
-      "keywords": ["electrical code compliance spokane valley", "code violation corrections WA"]
+      "keywords": [
+        "electrical code compliance spokane valley",
+        "code violation corrections WA"
+      ]
     },
     {
       "id": "ev-charger-installation",
@@ -248,7 +291,10 @@
         "Panel Capacity Assessment Included",
         "Rebate Documentation Provided"
       ],
-      "keywords": ["EV charger installation spokane valley", "Level 2 charger electrician WA"]
+      "keywords": [
+        "EV charger installation spokane valley",
+        "Level 2 charger electrician WA"
+      ]
     },
     {
       "id": "commercial-tenant-improvements",
@@ -256,7 +302,7 @@
       "shortDescription": "Electrical buildouts for commercial tenants -- from lighting and data circuits to panel and service upgrades.",
       "icon": "building",
       "image": {
-        "url": "/images/service-01.jpg",
+        "url": "/images/service-06.jpg",
         "alt": "Electricians completing a commercial tenant improvement electrical buildout",
         "fallback": "linear-gradient(135deg, #292524 0%, #FFBF00 100%)"
       },
@@ -276,14 +322,29 @@
         "Kitchen, Office, and Retail Buildouts",
         "COO Documentation Provided"
       ],
-      "keywords": ["commercial electrician spokane valley", "tenant improvement electrical WA"]
+      "keywords": [
+        "commercial electrician spokane valley",
+        "tenant improvement electrical WA"
+      ]
     }
   ],
   "whyChooseUs": [
-    { "icon": "shield", "text": "WA Licensed & Fully Insured" },
-    { "icon": "clock", "text": "24/7 Emergency Response" },
-    { "icon": "document", "text": "Transparent Written Estimates" },
-    { "icon": "check", "text": "OSHA 30 Certified Team" }
+    {
+      "icon": "shield",
+      "text": "WA Licensed & Fully Insured"
+    },
+    {
+      "icon": "clock",
+      "text": "24/7 Emergency Response"
+    },
+    {
+      "icon": "document",
+      "text": "Transparent Written Estimates"
+    },
+    {
+      "icon": "check",
+      "text": "OSHA 30 Certified Team"
+    }
   ],
   "testimonials": [
     {
@@ -308,8 +369,14 @@
   "ctaBanner": {
     "headline": "Need an Electrician in Spokane Valley?",
     "subheadline": "Licensed, insured, and experienced across residential and commercial electrical. Get a written estimate with no obligation.",
-    "ctaPrimary": { "label": "Request Service", "href": "/contact" },
-    "ctaSecondary": { "label": "Call (509) 321-7841", "href": "tel:+15093217841" },
+    "ctaPrimary": {
+      "label": "Request Service",
+      "href": "/contact"
+    },
+    "ctaSecondary": {
+      "label": "Call (509) 321-7841",
+      "href": "tel:+15093217841"
+    },
     "image": {
       "url": "/images/cta-banner.jpg",
       "alt": "Electrician completing a service upgrade on a commercial property at dusk",
@@ -336,18 +403,48 @@
       }
     },
     "credentials": [
-      { "icon": "award", "text": "WA Electrical Contractor License #PINNAPS853PK" },
-      { "icon": "shield", "text": "General Liability Insurance" },
-      { "icon": "clipboard", "text": "OSHA 30 Certified" },
-      { "icon": "document", "text": "NEC Current Code Trained" },
-      { "icon": "check", "text": "Permit-Pulling on Every Required Job" },
-      { "icon": "pin", "text": "Locally Owned Since 2013" }
+      {
+        "icon": "award",
+        "text": "WA Electrical Contractor License #PINNAPS853PK"
+      },
+      {
+        "icon": "shield",
+        "text": "General Liability Insurance"
+      },
+      {
+        "icon": "clipboard",
+        "text": "OSHA 30 Certified"
+      },
+      {
+        "icon": "document",
+        "text": "NEC Current Code Trained"
+      },
+      {
+        "icon": "check",
+        "text": "Permit-Pulling on Every Required Job"
+      },
+      {
+        "icon": "pin",
+        "text": "Locally Owned Since 2013"
+      }
     ],
     "quickFacts": [
-      { "number": "12+", "label": "Years in Business" },
-      { "number": "600+", "label": "Projects Completed" },
-      { "number": "5", "label": "Communities Served" },
-      { "number": "40+", "label": "Years Combined Experience" }
+      {
+        "number": "12+",
+        "label": "Years in Business"
+      },
+      {
+        "number": "600+",
+        "label": "Projects Completed"
+      },
+      {
+        "number": "5",
+        "label": "Communities Served"
+      },
+      {
+        "number": "40+",
+        "label": "Years Combined Experience"
+      }
     ]
   },
   "contactForm": {
@@ -388,12 +485,30 @@
     "copyright": "Pinnacle Power Systems. All rights reserved."
   },
   "gallery": [
-    { "url": "/images/work-01.jpg", "alt": "Completed 200A panel upgrade in a Spokane Valley home" },
-    { "url": "/images/work-02.jpg", "alt": "Level 2 EV charger installation in a residential garage" },
-    { "url": "/images/work-03.jpg", "alt": "LED recessed lighting retrofit in a commercial office space" },
-    { "url": "/images/work-04.jpg", "alt": "Commercial tenant improvement electrical buildout for a restaurant" },
-    { "url": "/images/work-05.jpg", "alt": "Code compliance corrections including GFCI outlet upgrades" },
-    { "url": "/images/work-06.jpg", "alt": "Outdoor security lighting installation on a residential property" }
+    {
+      "url": "/images/work-01.jpg",
+      "alt": "Completed 200A panel upgrade in a Spokane Valley home"
+    },
+    {
+      "url": "/images/work-02.jpg",
+      "alt": "Level 2 EV charger installation in a residential garage"
+    },
+    {
+      "url": "/images/work-03.jpg",
+      "alt": "LED recessed lighting retrofit in a commercial office space"
+    },
+    {
+      "url": "/images/work-04.jpg",
+      "alt": "Commercial tenant improvement electrical buildout for a restaurant"
+    },
+    {
+      "url": "/images/work-05.jpg",
+      "alt": "Code compliance corrections including GFCI outlet upgrades"
+    },
+    {
+      "url": "/images/work-06.jpg",
+      "alt": "Outdoor security lighting installation on a residential property"
+    }
   ],
   "faq": [
     {
