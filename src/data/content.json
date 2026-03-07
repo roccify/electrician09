@@ -116,7 +116,7 @@
       "shortDescription": "Safe, code-compliant panel replacements and capacity upgrades for homes and businesses.",
       "icon": "grid",
       "image": {
-        "url": "/images/svc-panel.jpg",
+        "url": "/images/service-01.jpg",
         "alt": "Licensed electrician upgrading a residential electrical panel",
         "fallback": "linear-gradient(135deg, #292524 0%, #FFBF00 100%)"
       },
@@ -144,7 +144,7 @@
       "shortDescription": "24/7 response for power outages, sparking outlets, tripped breakers, and urgent electrical failures.",
       "icon": "clock",
       "image": {
-        "url": "/images/svc-emergency.jpg",
+        "url": "/images/service-02.jpg",
         "alt": "Electrician responding to an emergency electrical repair at a home",
         "fallback": "linear-gradient(135deg, #292524 0%, #FFBF00 100%)"
       },
@@ -172,7 +172,7 @@
       "shortDescription": "Recessed, pendant, outdoor, and LED retrofit lighting installed cleanly and correctly.",
       "icon": "sun",
       "image": {
-        "url": "/images/svc-lighting.jpg",
+        "url": "/images/service-03.jpg",
         "alt": "Electrician installing recessed LED lighting in a residential kitchen",
         "fallback": "linear-gradient(135deg, #292524 0%, #FFBF00 100%)"
       },
@@ -200,7 +200,7 @@
       "shortDescription": "Identify and fix electrical code violations before they delay a sale or fail an inspection.",
       "icon": "clipboard",
       "image": {
-        "url": "/images/svc-compliance.jpg",
+        "url": "/images/service-02.jpg",
         "alt": "Electrician inspecting wiring for code compliance in a residential panel room",
         "fallback": "linear-gradient(135deg, #292524 0%, #FFBF00 100%)"
       },
@@ -228,7 +228,7 @@
       "shortDescription": "Level 2 home and commercial EV charger installation -- permitted, safe, and optimized for daily charging.",
       "icon": "arrow",
       "image": {
-        "url": "/images/svc-ev.jpg",
+        "url": "/images/service-05.jpg",
         "alt": "Level 2 EV charger installed in a residential garage in Spokane Valley",
         "fallback": "linear-gradient(135deg, #292524 0%, #FFBF00 100%)"
       },
@@ -256,7 +256,7 @@
       "shortDescription": "Electrical buildouts for commercial tenants -- from lighting and data circuits to panel and service upgrades.",
       "icon": "building",
       "image": {
-        "url": "/images/svc-commercial.jpg",
+        "url": "/images/service-01.jpg",
         "alt": "Electricians completing a commercial tenant improvement electrical buildout",
         "fallback": "linear-gradient(135deg, #292524 0%, #FFBF00 100%)"
       },
@@ -388,12 +388,12 @@
     "copyright": "Pinnacle Power Systems. All rights reserved."
   },
   "gallery": [
-    { "url": "/images/work-1.jpg", "alt": "Completed 200A panel upgrade in a Spokane Valley home" },
-    { "url": "/images/work-2.jpg", "alt": "Level 2 EV charger installation in a residential garage" },
-    { "url": "/images/work-3.jpg", "alt": "LED recessed lighting retrofit in a commercial office space" },
-    { "url": "/images/work-4.jpg", "alt": "Commercial tenant improvement electrical buildout for a restaurant" },
-    { "url": "/images/work-5.jpg", "alt": "Code compliance corrections including GFCI outlet upgrades" },
-    { "url": "/images/work-6.jpg", "alt": "Outdoor security lighting installation on a residential property" }
+    { "url": "/images/work-01.jpg", "alt": "Completed 200A panel upgrade in a Spokane Valley home" },
+    { "url": "/images/work-02.jpg", "alt": "Level 2 EV charger installation in a residential garage" },
+    { "url": "/images/work-03.jpg", "alt": "LED recessed lighting retrofit in a commercial office space" },
+    { "url": "/images/work-04.jpg", "alt": "Commercial tenant improvement electrical buildout for a restaurant" },
+    { "url": "/images/work-05.jpg", "alt": "Code compliance corrections including GFCI outlet upgrades" },
+    { "url": "/images/work-06.jpg", "alt": "Outdoor security lighting installation on a residential property" }
   ],
   "faq": [
     {
